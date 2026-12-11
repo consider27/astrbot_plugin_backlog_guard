@@ -1,0 +1,19 @@
+name: astrbot_plugin_backlog_guard
+display_name: 堆积熔断
+desc: 群聊机器人「沉默很久再一次性回一堆」的救火插件：同一会话同时挂起太多回复时丢掉旧的那批，单条回复生成超时也直接不发。
+short_desc: 回复堆积超阈值就丢旧的，避免一次性刷屏
+author: consider27
+version: 1.0.0
+repo: https://github.com/consider27/astrbot_plugin_backlog_guard
+license: MIT
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+  - telegram
+  - wecom
+  - lark
+  - dingtalk
+  - slack
+  - discord
+astrbot_version: ">=4.20,<5"

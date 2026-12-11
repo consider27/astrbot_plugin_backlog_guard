@@ -1,0 +1,26 @@
+{
+  "enable": {
+    "description": "是否启用堆积熔断",
+    "type": "bool",
+    "default": true
+  },
+  "max_backlog": {
+    "description": "同一会话最多允许多少条回复同时在生成",
+    "type": "int",
+    "default": 10,
+    "hint": "超过这个数量就按下面的模式丢弃，建议 8~12"
+  },
+  "overflow_action": {
+    "description": "超出上限时的处理方式",
+    "type": "string",
+    "default": "drop_old_keep_new",
+    "options": ["drop_old_keep_new", "drop_all"],
+    "hint": "drop_old_keep_new=丢掉旧的、保留最新这条；drop_all=连最新这条一起丢掉，等下一句重新开始"
+  },
+  "stale_after_seconds": {
+    "description": "单条回复生成超过多少秒就丢弃",
+    "type": "int",
+    "default": 120,
+    "hint": "0 表示不做过期检查。设成 120 的话，卡了 2 分钟以上的回复就不会再发出来了"
+  }
+}
